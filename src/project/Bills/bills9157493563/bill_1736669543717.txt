@@ -1,0 +1,23 @@
+        AtoZ general store   
+       Near AtoZ chock Hatia 
+--------------------------------------
+Name: zhankrut
+Phone: 9157493563
+Email: zhankrut@mail.com
+Date: Sun Jan 12 13:42:23 IST 2025
+=====================================
+Products purchased: 
+ID    Name                      Price      Discount(%)     Quantity  
+19    Portable Charger          1500       2%              4         
+25    Cooking Oil (1 liter)     150        7%              7         
+Total purchase: 6856.5
+=====================================
+     *****     
+   *       *   
+  *  O   O  *  
+  *    ^    *  
+  *   '-'   *  
+   *       *   
+     *****     
+
+Thank you for shopping with us!

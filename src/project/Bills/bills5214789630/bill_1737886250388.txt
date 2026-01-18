@@ -1,0 +1,23 @@
+        AtoZ general store   
+       Near AtoZ chock Hatia 
+--------------------------------------
+Name: zxcvbnm
+Phone: 5214789630
+Email: zxcvbnm
+Date: Sun Jan 26 15:40:50 IST 2025
+=====================================
+Products purchased: 
+ID    Name                      Price      Discount(%)     Quantity  
+21    Rice (1 kg)               50         3%              3         
+35    Apples (1 kg)             120        7%              200       
+Total purchase: 22465.5
+=====================================
+     *****     
+   *       *   
+  *  O   O  *  
+  *    ^    *  
+  *   '-'   *  
+   *       *   
+     *****     
+
+Thank you for shopping with us!

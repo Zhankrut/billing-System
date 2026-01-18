@@ -1,0 +1,21 @@
+ID,Product,Price,Discount(in %)
+1,Smartphone,15000,5
+2,Laptop,55000,8
+3,Smartwatch,7000,6
+4,Bluetooth Headphones,2000,4
+5,Tablet,25000,7
+6,LED TV,45000,3
+7,Gaming Console,35000,5
+8,Digital Camera,30000,2
+9,Bluetooth Speaker,5000,6
+10,Air Conditioner,40000,1
+11,Refrigerator,30000,4
+12,Washing Machine,25000,2
+13,Microwave Oven,10000,7
+14,Electric Kettle,3000,3
+15,Vacuum Cleaner,12000,8
+16,Hair Dryer,2000,5
+17,Electric Shaver,1500,6
+18,Fitness Tracker,4000,4
+19,Portable Charger,1500,2
+20,Wireless Mouse,1000,7

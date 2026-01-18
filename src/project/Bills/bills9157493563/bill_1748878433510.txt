@@ -1,0 +1,27 @@
+        AtoZ general store   
+       Near AtoZ chock Hatia 
+--------------------------------------
+Name: zhankrut
+Phone: 9157493563
+Email: zhankrut@mail.com
+Date: Mon Jun 02 21:03:53 IST 2025
+=====================================
+Products purchased: 
+ID    Name                      Price      Discount(%)     Quantity  
+21    Rice (1 kg)               50         3%              5         
+26    Lentils (1 kg)            70         4%              5         
+40    Carrots (1 kg)            50         8%              7         
+51    Shorts                    1000       8%              4         
+78    Popcorn Maker             1500       5%              1         
+4     Bluetooth Headphones      2000       4%              1         
+Total purchase: 7925.5
+=====================================
+     *****     
+   *       *   
+  *  O   O  *  
+  *    ^    *  
+  *   '-'   *  
+   *       *   
+     *****     
+
+Thank you for shopping with us!

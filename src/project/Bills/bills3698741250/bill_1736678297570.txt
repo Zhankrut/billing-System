@@ -1,0 +1,23 @@
+        AtoZ general store   
+       Near AtoZ chock Hatia 
+--------------------------------------
+Name: customer
+Phone: 3698741250
+Email: customer@mail.com
+Date: Sun Jan 12 16:08:17 IST 2025
+=====================================
+Products purchased: 
+ID    Name                      Price      Discount(%)     Quantity  
+21    Rice (1 kg)               50         3%              3         
+40    Carrots (1 kg)            50         8%              3         
+Total purchase: 283.5
+=====================================
+     *****     
+   *       *   
+  *  O   O  *  
+  *    ^    *  
+  *   '-'   *  
+   *       *   
+     *****     
+
+Thank you for shopping with us!

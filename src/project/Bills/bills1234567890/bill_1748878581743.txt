@@ -1,0 +1,22 @@
+        AtoZ general store   
+       Near AtoZ chock Hatia 
+--------------------------------------
+Name: abcd
+Phone: 1234567890
+Email: abcd@mail
+Date: Mon Jun 02 21:06:21 IST 2025
+=====================================
+Products purchased: 
+ID    Name                      Price      Discount(%)     Quantity  
+39    Onions (1 kg)             35         1%              5         
+Total purchase: 173.25
+=====================================
+     *****     
+   *       *   
+  *  O   O  *  
+  *    ^    *  
+  *   '-'   *  
+   *       *   
+     *****     
+
+Thank you for shopping with us!

@@ -1,0 +1,21 @@
+ID,Product,Price,Discount(in %)
+21,Rice (1 kg),50,3
+22,Wheat Flour (1 kg),40,5
+23,Sugar (1 kg),45,2
+24,Salt (1 kg),20,8
+25,Cooking Oil (1 liter),150,7
+26,Lentils (1 kg),70,4
+27,Tea Leaves (250 gm),80,6
+28,Coffee Powder (200 gm),120,5
+29,Milk (1 liter),60,2
+30,Bread (400 gm),30,1
+31,Butter (100 gm),50,9
+32,Eggs (dozen),70,3
+33,Cheese (200 gm),100,0
+34,Yogurt (500 ml),40,4
+35,Apples (1 kg),120,7
+36,Bananas (1 kg),50,5
+37,Tomatoes (1 kg),30,6
+38,Potatoes (1 kg),25,2
+39,Onions (1 kg),35,1
+40,Carrots (1 kg),50,8

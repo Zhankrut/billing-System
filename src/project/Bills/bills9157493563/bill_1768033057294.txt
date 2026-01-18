@@ -1,0 +1,23 @@
+        AtoZ general store   
+       Near AtoZ chock Hatia 
+--------------------------------------
+Name: zhankrut
+Phone: 9157493563
+Email: zhankrut@mail.com
+Date: Sat Jan 10 13:47:37 IST 2026
+=====================================
+Products purchased: 
+ID    Name                      Price      Discount(%)     Quantity  
+25    Cooking Oil (1 liter)     150        7%              6         
+20    Wireless Mouse            1000       7%              2         
+Total purchase: 2697.0
+=====================================
+     *****     
+   *       *   
+  *  O   O  *  
+  *    ^    *  
+  *   '-'   *  
+   *       *   
+     *****     
+
+Thank you for shopping with us!

@@ -1,0 +1,25 @@
+        AtoZ general store   
+       Near AtoZ chock Hatia 
+--------------------------------------
+Name: abcd
+Phone: 1234567890
+Email: abcd@mail
+Date: Sun Jan 12 12:16:54 IST 2025
+=====================================
+Products purchased: 
+ID    Name                      Price      Discount(%)     Quantity  
+1     Smartphone                15000      5%              6         
+2     Laptop                    55000      8%              5         
+10    Air Conditioner           40000      1%              8         
+16    Hair Dryer                2000       5%              4         
+Total purchase: 662900.0
+=====================================
+     *****     
+   *       *   
+  *  O   O  *  
+  *    ^    *  
+  *   '-'   *  
+   *       *   
+     *****     
+
+Thank you for shopping with us!

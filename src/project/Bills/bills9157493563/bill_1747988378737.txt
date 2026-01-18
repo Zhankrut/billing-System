@@ -1,0 +1,23 @@
+        AtoZ general store   
+       Near AtoZ chock Hatia 
+--------------------------------------
+Name: zhankrut
+Phone: 9157493563
+Email: zhankrut@mail.com
+Date: Fri May 23 13:49:38 IST 2025
+=====================================
+Products purchased: 
+ID    Name                      Price      Discount(%)     Quantity  
+30    Bread (400 gm)            30         1%              3         
+40    Carrots (1 kg)            50         8%              5         
+Total purchase: 319.1
+=====================================
+     *****     
+   *       *   
+  *  O   O  *  
+  *    ^    *  
+  *   '-'   *  
+   *       *   
+     *****     
+
+Thank you for shopping with us!
